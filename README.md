@@ -29,7 +29,91 @@ net.mbeffects.adhan
 └── AdhanPlayer.java        # Audio Engine for playing adhan.mp3
 
 ```
+```
+================================================================================
 
+Adhan v2.0.1/
+└── Adhan V2.0.1
+    ├── .preprocessed
+    │   └── net
+    │       └── mbeffects
+    │           └── adhan
+    ├── .settings
+    │   ├── org.eclipse.core.resources.prefs
+    │   └── org.eclipse.jdt.core.prefs
+    ├── bin
+    │   ├── img
+    │   │   └── icon.png
+    │   ├── net
+    │   │   └── mbeffects
+    │   │       └── adhan
+    │   │           ├── AdhanApp.class
+    │   │           ├── AdhanMainScreen$1.class
+    │   │           ├── AdhanMainScreen$2.class
+    │   │           ├── AdhanMainScreen$3.class
+    │   │           ├── AdhanMainScreen$4.class
+    │   │           ├── AdhanMainScreen$5.class
+    │   │           ├── AdhanMainScreen$6.class
+    │   │           ├── AdhanMainScreen$7.class
+    │   │           ├── AdhanMainScreen$8.class
+    │   │           ├── AdhanMainScreen$CustomColorLabel.class
+    │   │           ├── AdhanMainScreen$PrayerRowManager.class
+    │   │           ├── AdhanMainScreen.class
+    │   │           ├── AdhanPlayer.class
+    │   │           ├── AppSettings.class
+    │   │           ├── PrayerCalculator.class
+    │   │           ├── PreFajrAlarmPlayer.class
+    │   │           ├── PreFajrAlarmPlayer1.class
+    │   │           ├── TimerService$1.class
+    │   │           ├── TimerService$2.class
+    │   │           ├── TimerService$3.class
+    │   │           ├── TimerService$4.class
+    │   │           └── TimerService.class
+    │   ├── adhan.mp3
+    │   └── peep.mp3
+    ├── deliverables
+    │   ├── Standard
+    │   │   ├── 6.0.0
+    │   │   │   ├── Adhan-1.debug
+    │   │   │   ├── Adhan-2.debug
+    │   │   │   ├── Adhan-3.debug
+    │   │   │   ├── Adhan-4.debug
+    │   │   │   ├── Adhan-5.debug
+    │   │   │   ├── Adhan-6.debug
+    │   │   │   ├── Adhan-7.debug
+    │   │   │   ├── Adhan.cod
+    │   │   │   ├── Adhan.csl
+    │   │   │   ├── Adhan.cso
+    │   │   │   ├── Adhan.debug
+    │   │   │   ├── Adhan.jad
+    │   │   │   ├── Adhan.jar
+    │   │   │   └── Adhan.rapc
+    │   │   └── Adhan.alx
+    │   └── Web
+    ├── res
+    │   ├── img
+    │   │   └── icon.png
+    │   ├── adhan.mp3
+    │   └── peep.mp3
+    ├── src
+    │   └── net
+    │       └── mbeffects
+    │           └── adhan
+    │               ├── AdhanApp.java
+    │               ├── AdhanMainScreen.java
+    │               ├── AdhanPlayer.java
+    │               ├── AppSettings.java
+    │               ├── PrayerCalculator.java
+    │               ├── PreFajrAlarmPlayer.java
+    │               ├── PreFajrAlarmPlayer1.java
+    │               └── TimerService.java
+    ├── .classpath
+    ├── .project
+    ├── BlackBerry_App_Descriptor.xml
+    └── LOG V2.0.1.txt
+
+================================================================================
+```
 ---
 
 ##  How to Modify Prayer Calculations (`PrayerCalculator.java`)
