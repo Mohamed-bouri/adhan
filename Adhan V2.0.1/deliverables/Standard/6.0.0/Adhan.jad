@@ -1,0 +1,37 @@
+RIM-COD-SHA1-4: 28 be bb d0 82 90 7b b5 0c df 15 3c fc 68 8a da 2d 71 3b 35
+RIM-COD-SHA1-3: b3 16 69 ea d4 91 32 b2 4e 72 71 5e 09 88 c5 92 e0 ce bc 0d
+RIM-COD-SHA1-2: c7 c3 c6 27 9a 19 39 13 cc ea d1 9a 66 cd 07 c0 25 12 6c 4b
+RIM-COD-SHA1-1: 83 d4 8c 73 64 27 be 64 d3 0d c7 ae 91 4d 89 ba c4 8e ab e9
+RIM-MIDlet-Flags-1: 1
+MIDlet-Jar-Size: 827696
+MIDlet-Name: Adhan
+MIDlet-Jar-URL: Adhan.jar
+MicroEdition-Configuration: CLDC-1.1
+RIM-COD-URL-7: Adhan-7.cod
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-URL-6: Adhan-6.cod
+RIM-COD-URL-5: Adhan-5.cod
+RIM-COD-URL-4: Adhan-4.cod
+RIM-COD-URL-3: Adhan-3.cod
+RIM-COD-URL-2: Adhan-2.cod
+RIM-COD-URL-1: Adhan-1.cod
+RIM-COD-Size-7: 61744
+RIM-COD-Size-6: 49824
+RIM-COD-Size-5: 49824
+RIM-COD-Size-4: 49824
+RIM-COD-Size-3: 49824
+RIM-COD-Module-Name: Adhan
+RIM-COD-Size-2: 49824
+RIM-COD-Size-1: 59236
+RIM-COD-SHA1: 62 d5 06 55 bc 6e d6 21 85 e8 77 db 99 b7 5d fb 77 b3 35 98
+RIM-COD-Size: 55608
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Vendor: Research In Motion Limited
+MIDlet-1: Adhan,img/icon.png,net.mbeffects.adhan.AdhanApp
+RIM-COD-URL: Adhan.cod
+Manifest-Version: 1.0
+MIDlet-Version: 2.0.1
+RIM-COD-SHA1-7: 87 fc 8d ac ad 5e 78 8b 3a 7f 10 a7 3b 57 65 a4 a2 c8 6f 32
+RIM-COD-Creation-Time: 1788009932
+RIM-COD-SHA1-6: 2c 8e 7d 7d 5a e4 fc 74 c8 19 d6 3f c3 54 65 6d 41 34 b2 04
+RIM-COD-SHA1-5: e4 21 29 e6 55 c7 f0 1c c8 6b d9 84 e9 7c 92 69 24 40 0e 87

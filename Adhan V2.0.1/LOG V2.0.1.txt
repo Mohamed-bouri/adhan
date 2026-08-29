@@ -1,0 +1,15 @@
+changelog for this update:
+
+Fixed
+
+Prayer-time popup wasn't always appearing when the phone was locked or the app was in the background — it now forces the app to the foreground so it's always visible.
+The popup previously had no way to actually stop the Adhan sound — it now has a "Stop Adhan" button wired directly to the audio player.
+Added a "Stop Adhan / Alarm Sound" menu item as a manual backup, always available regardless of whether the popup shows.
+
+New: Pre-Fajr Alarm
+
+Plays peep.mp3 on a loop for 2 minutes before Fajr.
+One menu item cycles through the timing: Off → 15 min → 30 min → 1h → 1h30m → 2h → Off...
+Setting is saved and remembered between app launches.
+Has its own stoppable popup + Stop button, same as the main Adhan.
+Status line at the bottom of the screen shows the current setting (e.g. "Pre-Fajr 30 min" or "Pre-Fajr Off").
